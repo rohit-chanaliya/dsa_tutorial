@@ -17,7 +17,7 @@ python3 day01_python_and_basic_math/02_practice_questions.py
 | Day | Topic | Striver Step | Status |
 | :--- | :--- | :--- | :--- |
 | **Day 1** | Python Reset, Complexity & Digit Extraction | Step 1.1, 1.2, 1.4 | Done |
-| **Day 2** | Basic Math (Reverse Number, Armstrong, Palindrome) | Step 1.4 | In Progress |
+| **Day 2** | Basic Math (Reverse Number, Armstrong, Palindrome) | Step 1.4 | Done |
 | **Day 3** | Recursion Basics | Step 1.5 | Upcoming |
 | **Day 4** | Hashing (`dict`, `set`, `Counter`) & Frequency Counting | Step 1.6 | Upcoming |
 | **Day 5+** | Arrays (Easy → Medium), Two Pointers, Sliding Window | Step 3 | Upcoming |

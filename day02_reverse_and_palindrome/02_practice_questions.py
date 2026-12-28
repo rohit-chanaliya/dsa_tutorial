@@ -19,8 +19,12 @@ Run this file with:
 # Target Complexity: O(log10(N)) time, O(1) extra space.
 
 def reverse_number(n):
-    # TODO: Write your code here
-    pass
+    rev=0
+    while n>0:
+        digit=n%10
+        rev=rev*10+digit
+        n=n//10
+    return rev
 
 
 # ==============================================================================
@@ -45,9 +49,25 @@ def reverse_number(n):
 # Target Complexity: O(log10(N)) time, O(1) extra space.
 
 def is_armstrong(n):
-    # TODO: Write your code here
-    pass
+    original = n
+    total = 0
+    k = digit_count(n)
+    while n > 0:
+        last = n % 10
+        total = total + (last ** k)
+        n = n // 10
 
+    return original == total
+
+
+def digit_count(n):
+    if n == 0:
+        return 1
+    count = 0
+    while n > 0:
+        n = n // 10
+        count += 1
+    return count
 
 # ==============================================================================
 # Test Runner (Do not edit below this line)
