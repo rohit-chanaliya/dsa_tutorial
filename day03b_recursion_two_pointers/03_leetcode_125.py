@@ -34,8 +34,23 @@ Run locally with:
 
 class Solution:
     def isPalindrome(self, s: str) -> bool:
-        # TODO: Write your two-pointer code here
-        pass
+        left = 0
+        right = len(s) - 1
+        while left < right:
+            while left < right and not is_valid(s[left]):
+                left += 1
+            while left < right and not is_valid(s[right]):
+                right -= 1
+            if s[left].lower() != s[right].lower():
+                return False
+
+            left += 1
+            right -= 1
+
+        return True
+
+def is_valid(ch: str) -> bool:
+    return ("a" <= ch <= "z") or ("A" <= ch <= "Z") or ("0" <= ch <= "9")
 
 
 # ==============================================================================
