@@ -18,9 +18,12 @@ Run this file with:
 #
 # Target Complexity: O(N) time, O(N) stack space.
 
+
 def sum_n(n):
     # TODO: Write your recursive code here
-    pass
+    if n == 0:
+        return 0
+    return sum_n(n - 1) + n
 
 
 # ==============================================================================
@@ -36,9 +39,11 @@ def sum_n(n):
 #
 # Target Complexity: O(N) time, O(N) stack space.
 
+
 def factorial(n):
-    # TODO: Write your recursive code here
-    pass
+    if n == 0:
+        return 1
+    return factorial(n - 1) * n
 
 
 # ==============================================================================
