@@ -1,6 +1,6 @@
 # DSA Prep in Python (Striver Flow — Startup Focus)
 
-**Goal:** Crack mid-size / good startup interviews using clean, confident Python without AI autocomplete.  
+**Goal:** Crack strong **Product Startups / Mid-Size Companies / MNCs (SDE-1 / Early SDE-2)** over an **8-month plan (Jan–Aug 2027)** using clean Python without AI autocomplete (paired with System Design + CityPulse Go backend).  
 **Daily Commitment:** 1 – 1.5 hours/day.
 
 ## Daily Routine

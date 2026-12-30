@@ -1,11 +1,12 @@
 # Interview Prep Tracker — DSA + System Design
 
-> **Single source of truth** for progress tracking across sessions.  
-> **Target:** Mid-size / good startup interviews (Python, no AI autocomplete during practice)  
-> **Daily Time:** 1 – 1.5 hrs/day  
-> **Role / Experience Level:** SDE-1 & SDE-2 *(mid-size / good startups & better companies)*  
-> **Target Timeline:** 5–6 months *(target interview-ready: **May–June 2027**)*  
-> **Current Phase:** **Phase 1 (Month 1)** — ~80% DSA Foundation + ~20% System Design Fundamentals  
+> **Single source of truth** for DSA progress tracking across sessions (Office + Home).  
+> **Target:** Strong Product Startups / Mid-Size Companies / MNCs (Python, no AI autocomplete during practice)  
+> **Daily Time:** 1 – 1.5 hrs/day (Office light reading + Home deep focus)  
+> **Role / Experience Level:** SDE-1 & Early SDE-2  
+> **Target Timeline:** **8 months** *(Jan–Aug 2027 · full interview push: **Jul–Aug 2027**)*  
+> **Master 8-Month Plan (incl. CityPulse & CS Core):** `../plan/01-roadmap-8months.md`  
+> **Current Phase:** **Phase 1 (Month 1 — Jan 2027)** — ~70% DSA / ~20% System Design Fundamentals / ~10% CityPulse reading  
 > **Last Updated:** 2026-12-30
 
 ---
@@ -94,16 +95,20 @@ Legend: `[x]` Done | `[~]` In Progress | `[ ]` Upcoming | `[R]` Needs Revision
 
 ---
 
-## 3. 6-Month Execution Plan (1–1.5 hrs/day ≈ 8–10 hrs/week)
+## 3. 8-Month Execution Plan (Jan–Aug 2027 · 8–11 hrs/week)
 
-| Month | Phase & Split | DSA Focus | System Design Focus (LLD + HLD) | Milestone Check |
+*(Synced with `../plan/01-roadmap-8months.md` — CityPulse `server/` runs in parallel!)*
+
+| Month | Phase & Split (DSA/SD/Project) | DSA Focus | System Design & CS Core Focus | Milestone Check |
 | :--- | :--- | :--- | :--- | :--- |
-| **Month 1 (Jan)** | Phase 1 (80 / 20) | `day03b` (LC 125), Hashing, Sorting, Arrays, Strings | Fundamentals #1–#4 (HTTP/REST, Math, LB, SQL/NoSQL & Indexing) | Comfortable with Arrays/Hash/Strings Easy–Med |
-| **Month 2 (Feb)** | Phase 1→2 (75 / 25) | Two Pointers, Sliding Window, Binary Search, LL, Stack/Queue | Fundamentals #5–#8 (Caching, Sharding, Queues, CAP) + LLD #1 (OOP/SOLID) | All linear DSA patterns + SD building blocks solid |
-| **Month 3 (Mar)** | Phase 2 (60 / 40) | Binary Trees, BST, Heaps/PQ, Greedy | LLD #2–#6 (Patterns, Parking Lot, LRU, Rate Limiter, Splitwise) | Can code clean OOP LLD from scratch |
-| **Month 4 (Apr)** | Phase 2 (60 / 40) | Graphs (BFS/DFS/Topo/Dijkstra), DP Part 1 | LLD #7–#8 (Notification, BookMyShow) + HLD #1–#4 (TinyURL, RL, Notif, Feed) | Core SDE-2 LLD done + 4 HLD systems practiced |
-| **Month 5 (May)** | Phase 2→3 (50 / 50) | DP Part 2, Backtracking/Bits, Weak-Pattern Revision | HLD #5–#10 (Chat, Drive, Typeahead, Uber, Scheduler, Metrics) | Full syllabus covered once + revision list |
-| **Month 6 (Jun)** | Phase 3 (Mocks) | Timed mixed Mediums + weak spot drills | Timed LLD (60–75m) + HLD (45m) + project architecture deep dive | Interview ready for SDE-1 & SDE-2 |
+| **Month 1 (Jan)** | Foundation (70 / 20 / 10) | Sorting (`day05`), Arrays, Strings | Fundamentals #1–#4 (HTTP/REST, Math, LB, SQL/NoSQL & Indexing) | Arrays/Hash/Strings Easy–Med solid |
+| **Month 2 (Feb)** | Linear Patterns (65 / 20 / 15) | Two Pointers, Sliding Window, Binary Search | Fundamentals #5–#8 (Caching, Sharding, Queues, CAP) | Linear DSA + SD fundamentals 8/8 done |
+| **Month 3 (Mar)** | Structures + LLD (55 / 25 / 20) | Linked List, Stack/Queue & Monotonic, Trees intro | LLD #1–#3 (OOP/SOLID, Patterns, Parking Lot) | Clean OOP LLD from scratch |
+| **Month 4 (Apr)** | Trees/Heaps + HLD (50 / 30 / 20) | Trees/BST, Heaps/PQ, Greedy & Intervals | LLD #4–#6 (LRU, RL, Splitwise) + HLD #1–#2 (TinyURL, RL) | Strong Tree/Heap intuition + 2 HLD |
+| **Month 5 (May)** | Graphs + Systems (45 / 35 / 20) | Graphs (BFS/DFS/Topo/Dijkstra/UF basics) | LLD #7–#8 (Notification, BookMyShow) + HLD #3–#5 | Core Graphs + 5 HLD systems |
+| **Month 6 (Jun)** | DP + CS/DB Core (45 / 35 / 20) | DP (1D/2D/Knapsack/LIS), Backtracking, Bits | HLD #6–#8 + DBMS/OS/Net/Go Internals | Full syllabus touched once + Resume v2 |
+| **Month 7 (Jul)** | Revision + Warm-ups (40 / 40 / 20) | Timed core ~110–120 problems + weak list | HLD #9–#10 + 2 LLD + 2 HLD timed mocks | 10–15 warm-up applications & calibration |
+| **Month 8 (Aug)** | MNC / Target Push (35 / 35 / 30) | Daily timed mixed Mediums + missed Qs | Timed HLD (45m) + LLD (60m) + CityPulse deep dive | Active MNC / product interview loops |
 
 > **SDE-2 Reality Check:** Apart from DSA + LLD + HLD, keep 1–2 real work/personal project deep-dives ready (architecture, trade-offs, bottlenecks, failures, metrics) — interviewers almost always ask this.
 
@@ -131,3 +136,4 @@ You can call prep **interview level** when all 4 hold true:
 | 2026-12-30 | DSA (`day04`) | Rohit solved & self-fixed **LC 242 (Valid Anagram)** — **7/7 local PASS**. Code review caught hidden **$O(N^2)$** bug (`t[y] not in s` instead of `t[y] not in freq`). | Fix `not in s` → `freq.get(ch, 0) == 0`, state T/S complexity, submit LC 242 on LeetCode to close Day 4. |
 | 2026-12-30 | DSA (`day04`) | Confirmed **LC 242 (Valid Anagram)** submitted/solved on LeetCode. **Day 4 fully wrapped up** (`~29%` DSA core topics). | Optional 10-min `set` warm-up: **LC 217 (Contains Duplicate)**. Next module: **Day 5 — Sorting Basics & Custom Comparators**. |
 | 2026-12-30 | DSA (`day05`) | Scaffolded `day05_sorting/` (`01_concept.md`, `02_practice_questions.py`, `03_leetcode_912.py`). | Read Day 5 concept (Brute → Bottleneck → Merge/Quick → Timsort/`sort(key=...)`), solve Q1 + Q2 + LC 912. |
+| 2026-12-30 | Planning | Extended target timeline to **8 months (Jan–Aug 2027)** for **MNC / strong product companies**; organized parent `interview_prep/plan/` with Office vs Home split & CityPulse Go track. | Read Day 5 concept at office, solve Q1 + Q2 + LC 912 at home, start SD Fundamental #1 on weekend. |

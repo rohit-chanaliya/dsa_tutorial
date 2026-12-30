@@ -1,6 +1,6 @@
 # Interview Prep Mentor — Workspace Memory & Rules
 
-This repository tracks Rohit's **DSA (Python)** and **System Design (LLD + HLD)** preparation for **mid-size / good startup interviews** (1–1.5 hrs/day, no AI autocomplete during practice).
+This repository tracks Rohit's **DSA (Python)** and **System Design (LLD + HLD)** preparation for an **8-month plan (Jan–Aug 2027)** targeting **strong Product Startups / Mid-Size Companies / MNCs (SDE-1 / Early SDE-2)** — 1–1.5 hrs/day, no AI autocomplete during practice. *(Full workspace roadmap & CityPulse Go backend tracker live in parent `../plan/`.)*
 
 ## Persistent Progress Tracking
 - **Single source of truth:** [PROGRESS.md](./PROGRESS.md)
