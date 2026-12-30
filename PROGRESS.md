@@ -6,7 +6,7 @@
 > **Role / Experience Level:** SDE-1 & SDE-2 *(mid-size / good startups & better companies)*  
 > **Target Timeline:** 5–6 months *(target interview-ready: **May–June 2027**)*  
 > **Current Phase:** **Phase 1 (Month 1)** — ~80% DSA Foundation + ~20% System Design Fundamentals  
-> **Last Updated:** 2026-12-29
+> **Last Updated:** 2026-12-30
 
 ---
 
@@ -14,7 +14,7 @@
 
 | Track | Completed | In Progress | Total Core Topics | Interview Readiness |
 | :--- | :---: | :---: | :---: | :--- |
-| **DSA (Python)** | 4 | 1 | 17 | ~24% *(Foundation stage)* |
+| **DSA (Python)** | 5 | 0 | 17 | ~29% *(Foundation stage)* |
 | **System Design — Fundamentals** | 0 | 0 | 8 | 0% *(Not started)* |
 | **System Design — LLD (Machine Coding)** | 0 | 0 | 8 | 0% *(Not started)* |
 | **System Design — HLD (Architecture)** | 0 | 0 | 10 | 0% *(Not started)* |
@@ -33,7 +33,7 @@ Legend: `[x]` Done | `[~]` In Progress | `[ ]` Upcoming | `[R]` Needs Revision
 | 2 | `[x]` | Basic Math: Reverse, Armstrong, Palindrome (`day02`) | 1.4 | Practice + LC 9 (half-reverse) | Done |
 | 3 | `[x]` | Recursion Basics: Sum, Factorial, Fibonacci (`day03`) | 1.5 | Practice + LC 509 | Done |
 | 4 | `[x]` | Recursion + Two Pointers (`day03b`) | 1.5 | Reverse array, Palindrome, **LC 125 (8/8 local PASS, O(N)/O(1))** | Submit on LeetCode; guided on `isalnum()` + inner bounds — revisit later to verify solo |
-| 5 | `[~]` | Hashing (`dict`, `set`, `Counter`) & Frequency (`day04`) | 1.6 | Practice (freq + min/max freq) + LC 242 (Valid Anagram) | Files created — pending practice at home |
+| 5 | `[x]` | Hashing (`dict`, `set`, `Counter`) & Frequency (`day04`) | 1.6 | Q1 (4/4 solo), Q2 (5/5 guided), **LC 242 (7/7 local + LC submitted, O(N)/O(1))** | Revisit Q2 solo later; confirm LC 125 submitted on LeetCode |
 | 6 | `[ ]` | Sorting Basics & Custom Comparators | 2.1, 2.2 | Merge/Quick intuition + Python `sort(key=...)` | |
 | 7 | `[ ]` | Arrays (Easy → Medium) + Prefix Sum / Kadane | 3 | 2Sum, Subarray Sum K, Rotate, Kadane | High startup frequency |
 | 8 | `[ ]` | Two Pointers & Sliding Window | 10 | Variable + fixed window patterns | High startup frequency |
@@ -127,3 +127,6 @@ You can call prep **interview level** when all 4 hold true:
 | 2026-12-29 | Planning | Locked target: **SDE-1 & SDE-2**, timeline **5–6 months** (target ready: May–June 2027). Added 6-month execution plan to `PROGRESS.md`. | Finish `day03b` (`LC 125`) → Day 4 Hashing + SD Fundamental #1 on weekend. |
 | 2026-12-29 | DSA (`day03b`) | Solved **LC 125 (Valid Palindrome)** with two pointers — 8/8 local tests PASS, O(N) time, O(1) extra space. Note: needed explanation on `isalnum()` & inner `left < right` guard; worth revisiting solo once. | Submit LC 125 on LeetCode, confirm T/S complexity, then start **Day 4 (Hashing)** + SD Fundamental #1 on weekend. |
 | 2026-12-29 | DSA (`day04`) | Created `day04_hashing/` (`01_concept.md`, `02_practice_questions.py`, `03_leetcode_242.py`). | Complete Day 4 Hashing practice + LC 242 at home, submit LC 125, and start SD Fundamental #1 on weekend. |
+| 2026-12-30 | DSA (`day04`) | Rebuilt Hashing concept (Brute → Array Hashing → Dict). Q1 `count_frequencies` **4/4 PASS solo**. Q2 `highest_lowest_freq` **5/5 PASS** (fixed unpacking/init/indentation/tie-breaker/return — revisit solo later). | Solve **LC 242 (Valid Anagram)** solo from Brute → Better → Optimized, then state T/S complexity. |
+| 2026-12-30 | DSA (`day04`) | Rohit solved & self-fixed **LC 242 (Valid Anagram)** — **7/7 local PASS**. Code review caught hidden **$O(N^2)$** bug (`t[y] not in s` instead of `t[y] not in freq`). | Fix `not in s` → `freq.get(ch, 0) == 0`, state T/S complexity, submit LC 242 on LeetCode to close Day 4. |
+| 2026-12-30 | DSA (`day04`) | Confirmed **LC 242 (Valid Anagram)** submitted/solved on LeetCode. **Day 4 fully wrapped up** (`~29%` DSA core topics). | Optional 10-min `set` warm-up: **LC 217 (Contains Duplicate)**. Next module: **Day 5 — Sorting Basics & Custom Comparators**. |

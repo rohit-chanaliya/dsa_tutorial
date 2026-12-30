@@ -32,8 +32,18 @@ Run locally with:
 
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
-        # TODO: Write your hashing code here (no sorting, no Counter!)
-        pass
+        freq={}
+
+        if len(s)!=len(t):
+            return False
+        for x in range(len(s)):
+           freq[s[x]]=freq.get(s[x],0)+1
+        for y in range(len(t)):
+            if freq.get(t[y],0)==0:
+                return False
+            freq[t[y]]-=1
+        return True
+
 
 
 # ==============================================================================

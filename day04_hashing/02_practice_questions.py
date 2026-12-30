@@ -21,8 +21,11 @@ Run this file with:
 
 
 def count_frequencies(arr):
-    # TODO: Write your code here
-    pass
+    freq={}
+
+    for x in arr:
+        freq[x]=freq.get(x,0)+1
+    return freq
 
 
 # ==============================================================================
@@ -49,8 +52,21 @@ def count_frequencies(arr):
 
 
 def highest_lowest_freq(arr):
-    # TODO: Write your code here
-    pass
+    freq = {}
+    for x in arr:
+        freq[x] = freq.get(x, 0) + 1
+    max_freq, max_elem = float("-inf"), None
+    min_freq, min_elem = float("inf"), None
+    for num, count in freq.items():
+        if count > max_freq or (count == max_freq and num < max_elem):
+            max_freq = count
+            max_elem = num
+        if count < min_freq or (count == min_freq and num < min_elem):
+            min_freq = count
+            min_elem = num
+
+    return (max_elem, min_elem)
+
 
 
 # ==============================================================================
