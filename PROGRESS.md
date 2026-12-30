@@ -14,7 +14,7 @@
 
 | Track | Completed | In Progress | Total Core Topics | Interview Readiness |
 | :--- | :---: | :---: | :---: | :--- |
-| **DSA (Python)** | 5 | 0 | 17 | ~29% *(Foundation stage)* |
+| **DSA (Python)** | 5 | 1 | 17 | ~29% *(Foundation stage)* |
 | **System Design — Fundamentals** | 0 | 0 | 8 | 0% *(Not started)* |
 | **System Design — LLD (Machine Coding)** | 0 | 0 | 8 | 0% *(Not started)* |
 | **System Design — HLD (Architecture)** | 0 | 0 | 10 | 0% *(Not started)* |
@@ -34,7 +34,7 @@ Legend: `[x]` Done | `[~]` In Progress | `[ ]` Upcoming | `[R]` Needs Revision
 | 3 | `[x]` | Recursion Basics: Sum, Factorial, Fibonacci (`day03`) | 1.5 | Practice + LC 509 | Done |
 | 4 | `[x]` | Recursion + Two Pointers (`day03b`) | 1.5 | Reverse array, Palindrome, **LC 125 (8/8 local PASS, O(N)/O(1))** | Submit on LeetCode; guided on `isalnum()` + inner bounds — revisit later to verify solo |
 | 5 | `[x]` | Hashing (`dict`, `set`, `Counter`) & Frequency (`day04`) | 1.6 | Q1 (4/4 solo), Q2 (5/5 guided), **LC 242 (7/7 local + LC submitted, O(N)/O(1))** | Revisit Q2 solo later; confirm LC 125 submitted on LeetCode |
-| 6 | `[ ]` | Sorting Basics & Custom Comparators | 2.1, 2.2 | Merge/Quick intuition + Python `sort(key=...)` | |
+| 6 | `[~]` | Sorting Basics & Custom Comparators (`day05`) | 2.1, 2.2 | Selection + Custom `sort(key=...)` + LC 912 (Merge Sort) | Files created — start concept & practice |
 | 7 | `[ ]` | Arrays (Easy → Medium) + Prefix Sum / Kadane | 3 | 2Sum, Subarray Sum K, Rotate, Kadane | High startup frequency |
 | 8 | `[ ]` | Two Pointers & Sliding Window | 10 | Variable + fixed window patterns | High startup frequency |
 | 9 | `[ ]` | Binary Search (1D + Search on Answer) | 4 | Classic BS + Lower/Upper bound + 2 answer BS | |
@@ -130,3 +130,4 @@ You can call prep **interview level** when all 4 hold true:
 | 2026-12-30 | DSA (`day04`) | Rebuilt Hashing concept (Brute → Array Hashing → Dict). Q1 `count_frequencies` **4/4 PASS solo**. Q2 `highest_lowest_freq` **5/5 PASS** (fixed unpacking/init/indentation/tie-breaker/return — revisit solo later). | Solve **LC 242 (Valid Anagram)** solo from Brute → Better → Optimized, then state T/S complexity. |
 | 2026-12-30 | DSA (`day04`) | Rohit solved & self-fixed **LC 242 (Valid Anagram)** — **7/7 local PASS**. Code review caught hidden **$O(N^2)$** bug (`t[y] not in s` instead of `t[y] not in freq`). | Fix `not in s` → `freq.get(ch, 0) == 0`, state T/S complexity, submit LC 242 on LeetCode to close Day 4. |
 | 2026-12-30 | DSA (`day04`) | Confirmed **LC 242 (Valid Anagram)** submitted/solved on LeetCode. **Day 4 fully wrapped up** (`~29%` DSA core topics). | Optional 10-min `set` warm-up: **LC 217 (Contains Duplicate)**. Next module: **Day 5 — Sorting Basics & Custom Comparators**. |
+| 2026-12-30 | DSA (`day05`) | Scaffolded `day05_sorting/` (`01_concept.md`, `02_practice_questions.py`, `03_leetcode_912.py`). | Read Day 5 concept (Brute → Bottleneck → Merge/Quick → Timsort/`sort(key=...)`), solve Q1 + Q2 + LC 912. |

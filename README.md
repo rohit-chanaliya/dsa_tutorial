@@ -21,5 +21,5 @@ python3 day01_python_and_basic_math/02_practice_questions.py
 | **Day 3** | Recursion Basics | Step 1.5 | Done |
 | **Day 3.5** | Recursion with Two Pointers (Reverse Array, Palindrome) | Step 1.5 | Done |
 | **Day 4** | Hashing (`dict`, `set`, `Counter`) & Frequency Counting | Step 1.6 | Done |
-| **Day 5** | Sorting Basics & Custom Comparators | Step 2.1, 2.2 | Upcoming |
+| **Day 5** | Sorting Basics & Custom Comparators | Step 2.1, 2.2 | In Progress |
 | **Day 6+** | Arrays (Easy → Medium), Two Pointers, Sliding Window | Step 3 | Upcoming |
