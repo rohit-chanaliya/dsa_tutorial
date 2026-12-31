@@ -24,6 +24,21 @@
 
 ---
 
+## Current Focus: 5-Day Revision (before Arrays)
+
+**Why:** Day 1–5 topics were done back-to-back with no revision, and Rohit feels he is forgetting and mixing them up. No new topics until this is done.  
+**Rules:** 30–40 min/day, blank file, don't open old solutions. Try 15 min; if stuck, look, then rewrite it the next day.
+
+| Rev Day | Status | Write without looking | File | Solo / Needed help |
+| :---: | :---: | :--- | :--- | :--- |
+| 1 | `[ ]` | `count_digits`, `reverse_number` | `revision/day1_digits.py` | |
+| 2 | `[ ]` | `factorial`, `reverse_array` | `revision/day2_recursion.py` | |
+| 3 | `[ ]` | `count_frequencies`, LC 242 | `revision/day3_hashing.py` | |
+| 4 | `[ ]` | LC 125, `selection_sort` | `revision/day4_pointers_and_selection.py` | |
+| 5 | `[ ]` | `merge`, then `merge_sort` if possible | `revision/day5_merge_sort.py` | |
+
+---
+
 ## 1. DSA Track (Striver A2Z + Startup Patterns)
 
 Legend: `[x]` Done | `[~]` In Progress | `[ ]` Upcoming | `[R]` Needs Revision
@@ -144,3 +159,4 @@ You can call prep **interview level** when all 4 hold true:
 | 2026-12-31 | DSA (`day05`) | **Merge Sort working** (`merge` + `merge_sort`): all 7 LC 912 cases + N=50,000 PASS when run separately. Split slicing solo; guided on recursion structure and base case (`return arr`, not `[]`). | Move into `03_leetcode_912.py`, run 7/7, submit on LeetCode, explain T/S. Rewrite solo after 2–3 days. |
 | 2026-12-31 | DSA (`day05`) | **LC 912 (Merge Sort) 7/7 local PASS** in `03_leetcode_912.py` (fixed helpers nested inside class). | Confirm LeetCode submission, explain T/S for LC 912 + Q2, solo rewrite after 2–3 days. |
 | 2026-12-31 | DSA (`day05`) | Rohit confirmed **LC 912 submitted on LeetCode**. Worked out that 8 elements need 3 halvings (log N levels); O(N log N) / O(N) then explained. | State Q2 T/S, then close Day 5. Solo rewrite of Merge Sort after 2–3 days. |
+| 2026-12-31 | Planning | Added a **5-day revision plan** and `revision/` (blank functions + tests); Arrays paused until it is done. | Revision Day 1: `count_digits`, `reverse_number`. Q2 T/S still open. |
