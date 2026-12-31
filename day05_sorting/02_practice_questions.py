@@ -20,8 +20,14 @@ Run this file with:
 
 
 def selection_sort(arr):
-    # TODO: Write your Selection Sort code here
-    pass
+    n = len(arr)
+    for i in range(n - 1):
+        min_idx = i
+        for j in range(i + 1, n):
+            if arr[j] < arr[min_idx]:
+                min_idx = j
+        arr[i], arr[min_idx] = arr[min_idx], arr[i]
+    return arr
 
 
 # ==============================================================================
@@ -45,8 +51,11 @@ def selection_sort(arr):
 
 
 def sort_by_freq_then_val(arr):
-    # TODO: Write your code here using freq dict + sorted(..., key=...)
-    pass
+    freq = {}
+
+    for x in arr:
+        freq[x] = freq.get(x, 0) + 1
+    return sorted(arr, key=lambda x: (-freq[x], x))
 
 
 # ==============================================================================

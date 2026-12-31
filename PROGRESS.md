@@ -7,7 +7,7 @@
 > **Target Timeline:** **8 months** *(Jan–Aug 2027 · full interview push: **Jul–Aug 2027**)*  
 > **Master 8-Month Plan (incl. CityPulse & CS Core):** `../plan/01-roadmap-8months.md`  
 > **Current Phase:** **Phase 1 (Month 1 — Jan 2027)** — ~70% DSA / ~20% System Design Fundamentals / ~10% CityPulse reading  
-> **Last Updated:** 2026-12-30
+> **Last Updated:** 2026-12-31
 
 ---
 
@@ -32,10 +32,10 @@ Legend: `[x]` Done | `[~]` In Progress | `[ ]` Upcoming | `[R]` Needs Revision
 | :---: | :---: | :--- | :--- | :--- | :--- |
 | 1 | `[x]` | Python Reset, Complexity & Digit Extraction (`day01`) | 1.1, 1.2, 1.4 | Practice + LC 1295 | Done |
 | 2 | `[x]` | Basic Math: Reverse, Armstrong, Palindrome (`day02`) | 1.4 | Practice + LC 9 (half-reverse) | Done |
-| 3 | `[x]` | Recursion Basics: Sum, Factorial, Fibonacci (`day03`) | 1.5 | Practice + LC 509 | Done |
-| 4 | `[x]` | Recursion + Two Pointers (`day03b`) | 1.5 | Reverse array, Palindrome, **LC 125 (8/8 local PASS, O(N)/O(1))** | Submit on LeetCode; guided on `isalnum()` + inner bounds — revisit later to verify solo |
-| 5 | `[x]` | Hashing (`dict`, `set`, `Counter`) & Frequency (`day04`) | 1.6 | Q1 (4/4 solo), Q2 (5/5 guided), **LC 242 (7/7 local + LC submitted, O(N)/O(1))** | Revisit Q2 solo later; confirm LC 125 submitted on LeetCode |
-| 6 | `[~]` | Sorting Basics & Custom Comparators (`day05`) | 2.1, 2.2 | Selection + Custom `sort(key=...)` + LC 912 (Merge Sort) | Files created — start concept & practice |
+| 3 | `[x]` | Recursion Basics: Sum, Factorial, Fibonacci (`day03`) | 1.5 | Practice + LC 509 (recursive, O(2^N) as asked) | Done; O(N)/O(1) optimization review pending (latest by DP, #16) |
+| 4 | `[x]` | Recursion + Two Pointers (`day03b`) | 1.5 | Reverse array, Palindrome, **LC 125 (8/8 local PASS + LC submitted, O(N)/O(1))** | Guided on `isalnum()` + inner bounds — revisit later to verify solo |
+| 5 | `[x]` | Hashing (`dict`, `set`, `Counter`) & Frequency (`day04`) | 1.6 | Q1 (4/4 solo), Q2 (5/5 guided), **LC 242 (7/7 local + LC submitted, O(N)/O(1))** | Revisit Q2 solo later |
+| 6 | `[~]` | Sorting Basics & Custom Comparators (`day05`) | 2.1, 2.2 | Selection (**6/6 PASS, O(N²)/O(1)**) + Custom `sort(key=...)` (**6/6 PASS**) + LC 912 (Merge Sort) | Q1 & Q2 done (`02_practice_questions.py` 12/12 PASS; Q2 guided on `(-freq[x], x)`, T/S to confirm); **LC 912 7/7 local PASS + LC submitted (guided)**; Q2 T/S + solo revisit pending |
 | 7 | `[ ]` | Arrays (Easy → Medium) + Prefix Sum / Kadane | 3 | 2Sum, Subarray Sum K, Rotate, Kadane | High startup frequency |
 | 8 | `[ ]` | Two Pointers & Sliding Window | 10 | Variable + fixed window patterns | High startup frequency |
 | 9 | `[ ]` | Binary Search (1D + Search on Answer) | 4 | Classic BS + Lower/Upper bound + 2 answer BS | |
@@ -137,3 +137,10 @@ You can call prep **interview level** when all 4 hold true:
 | 2026-12-30 | DSA (`day04`) | Confirmed **LC 242 (Valid Anagram)** submitted/solved on LeetCode. **Day 4 fully wrapped up** (`~29%` DSA core topics). | Optional 10-min `set` warm-up: **LC 217 (Contains Duplicate)**. Next module: **Day 5 — Sorting Basics & Custom Comparators**. |
 | 2026-12-30 | DSA (`day05`) | Scaffolded `day05_sorting/` (`01_concept.md`, `02_practice_questions.py`, `03_leetcode_912.py`). | Read Day 5 concept (Brute → Bottleneck → Merge/Quick → Timsort/`sort(key=...)`), solve Q1 + Q2 + LC 912. |
 | 2026-12-30 | Planning | Extended target timeline to **8 months (Jan–Aug 2027)** for **MNC / strong product companies**; organized parent `interview_prep/plan/` with Office vs Home split & CityPulse Go track. | Read Day 5 concept at office, solve Q1 + Q2 + LC 912 at home, start SD Fundamental #1 on weekend. |
+| 2026-12-31 | DSA (`day05`) | Solved **Q1 `selection_sort`** (**6/6 local PASS**), verified **O(N²) time / O(1) space**, and explained why it stays slow even on sorted input (inner loop always scans all remaining elements). Fixed swap-inside-loop & `print` vs `return` bugs; understood `range(n-1)` vs `range(i+1, n)`. | Next (one step at a time): Bubble/Insertion intuition, Q2 `sort_by_freq_then_val`, or Merge Sort (`LC 912`). |
+| 2026-12-31 | DSA (`day05`) | Solved **Q2 `sort_by_freq_then_val`** (**6/6 local PASS**; `02_practice_questions.py` **12/12 PASS**). Wrote `freq` dict loop solo; guided on `sorted(..., key=...)` tuple `(-freq[x], x)` (sticky-note mental model). Revisit Q1/Q2 solo later & confirm Q2 T/S. | Next: **Merge Sort (`LC 912`)** from scratch (step-by-step visual, no dump), then quick Bubble/Insertion intuition. |
+| 2026-12-31 | DSA (review) | Repo scan: Day 1–4 all local tests PASS. Rohit confirmed **LC 125 submitted on LeetCode**. LC 509 recursive solution matches the task as set; optimization was a later review step. | **LC 912**: start with the merge step (two sorted lists → one). |
+| 2026-12-31 | DSA (`day05`) | Wrote the **merge step** of LC 912 (two sorted lists → one); tests PASS. Main loop mostly solo (fixed `.add` → `append` and reversed comparison); guided on leftover loops (`j < len(right)`). Found sorting confusing, so keep steps small. | Split step: halve the array + recursion, then combine into LC 912. Revisit merge solo. |
+| 2026-12-31 | DSA (`day05`) | **Merge Sort working** (`merge` + `merge_sort`): all 7 LC 912 cases + N=50,000 PASS when run separately. Split slicing solo; guided on recursion structure and base case (`return arr`, not `[]`). | Move into `03_leetcode_912.py`, run 7/7, submit on LeetCode, explain T/S. Rewrite solo after 2–3 days. |
+| 2026-12-31 | DSA (`day05`) | **LC 912 (Merge Sort) 7/7 local PASS** in `03_leetcode_912.py` (fixed helpers nested inside class). | Confirm LeetCode submission, explain T/S for LC 912 + Q2, solo rewrite after 2–3 days. |
+| 2026-12-31 | DSA (`day05`) | Rohit confirmed **LC 912 submitted on LeetCode**. Worked out that 8 elements need 3 halvings (log N levels); O(N log N) / O(N) then explained. | State Q2 T/S, then close Day 5. Solo rewrite of Merge Sort after 2–3 days. |

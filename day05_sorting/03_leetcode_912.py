@@ -26,13 +26,42 @@ Run locally with:
     python3 day05_sorting/03_leetcode_912.py
 """
 
-from typing import List
-
 
 class Solution:
     def sortArray(self, nums: List[int]) -> List[int]:
-        # TODO: Implement Merge Sort (divide + merge two sorted halves)
-        pass
+        return merge_sort(nums)
+
+
+def merge(left, right):
+    sorted_list = []
+    i, j = 0, 0
+
+    while i < len(left) and j < len(right):
+        if left[i] < right[j]:
+            sorted_list.append(left[i])
+            i += 1
+        else:
+            sorted_list.append(right[j])
+            j += 1
+    while j < len(right):
+        sorted_list.append(right[j])
+        j += 1
+    while i < len(left):
+        sorted_list.append(left[i])
+        i += 1
+
+    return sorted_list
+
+
+def merge_sort(arr):
+    if len(arr) <= 1:
+        return arr
+
+    mid = len(arr) // 2
+    left = merge_sort(arr[:mid])
+    right = merge_sort(arr[mid:])
+
+    return merge(left, right)
 
 
 # ==============================================================================
